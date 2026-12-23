@@ -54,6 +54,7 @@ Awesome AI Tools of the Future
 - [Perplexity](https://www.perplexity.ai)
 - [YOU](https://you.com)
 - [Consensus](https://consensus.app/search/)
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Free evidence-based clinical reference portal with 60 browser-private calculators, 52 health quizzes, and a zero-auth Remote MCP server (Zero-PHI).
 
 ### Community
 - [Hugging Face](https://huggingface.co)
